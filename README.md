@@ -1,0 +1,5 @@
+BookApp:
+
+O BookApp é um aplicativo de avaliação de livros idealizado pela estudante Nicole Ostrowski Senff durante as aulas de Programação Mobile lecionadas pelo professor Vinícius Bortolini. Todo o Aplicativo foi desenvolvido por meio do Vibe Coding utilizando o Google Gemini e o Claude AI para criar, testar, executar e resolver problemas no código em DART e Flutter.
+
+A ideia inicial do aplicativo envolvia a interação entre um App de avaliação de livros integrado ao Spotify, onde pessoas poderiam associar músicas e criarem playlists dentro de um aplicativo de avaliação de leituras. No entanto, por falta de tempo e paciência, a estudante optou por manter o aplicativo mais simples, sendo somente um site para dar notas a livros, com um sistema de estrelas que vão de 0-5, incluindo intervalos de .5. Além disso, o usuário pode comentar especificamente sobre cada uma das páginas do livro e, caso desejar, pode checar informações sobre o livro clicando em cima do card em que ele aparece. Todas as atualizações, avaliações e resenhas são atualizadas na aba "Perfil" e elas podem ser filtradas por três categorias diferentes.
